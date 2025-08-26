@@ -1,0 +1,13 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/ayushranjansahoo/Desktop/manim/media/videos/string_theory/1080p60/partial_movie_files/StringTheoryExplanation/3977891868_3391438648_223132457.mp4'
+file 'file:/Users/ayushranjansahoo/Desktop/manim/media/videos/string_theory/1080p60/partial_movie_files/StringTheoryExplanation/2852726489_1839128356_3771210805.mp4'
+file 'file:/Users/ayushranjansahoo/Desktop/manim/media/videos/string_theory/1080p60/partial_movie_files/StringTheoryExplanation/2852726489_818423424_468153811.mp4'
+file 'file:/Users/ayushranjansahoo/Desktop/manim/media/videos/string_theory/1080p60/partial_movie_files/StringTheoryExplanation/2852726489_2408024828_1546774025.mp4'
+file 'file:/Users/ayushranjansahoo/Desktop/manim/media/videos/string_theory/1080p60/partial_movie_files/StringTheoryExplanation/2852726489_3512010646_2142343125.mp4'
+file 'file:/Users/ayushranjansahoo/Desktop/manim/media/videos/string_theory/1080p60/partial_movie_files/StringTheoryExplanation/2852726489_2408024828_1504283936.mp4'
+file 'file:/Users/ayushranjansahoo/Desktop/manim/media/videos/string_theory/1080p60/partial_movie_files/StringTheoryExplanation/2852726489_2866390696_1706708619.mp4'
+file 'file:/Users/ayushranjansahoo/Desktop/manim/media/videos/string_theory/1080p60/partial_movie_files/StringTheoryExplanation/2852726489_1734327179_1804402451.mp4'
+file 'file:/Users/ayushranjansahoo/Desktop/manim/media/videos/string_theory/1080p60/partial_movie_files/StringTheoryExplanation/2852726489_1222898490_1698227124.mp4'
+file 'file:/Users/ayushranjansahoo/Desktop/manim/media/videos/string_theory/1080p60/partial_movie_files/StringTheoryExplanation/2852726489_2408024828_1418127236.mp4'
+file 'file:/Users/ayushranjansahoo/Desktop/manim/media/videos/string_theory/1080p60/partial_movie_files/StringTheoryExplanation/2852726489_2408024828_3687854515.mp4'
+file 'file:/Users/ayushranjansahoo/Desktop/manim/media/videos/string_theory/1080p60/partial_movie_files/StringTheoryExplanation/2852726489_281341150_1910351055.mp4'

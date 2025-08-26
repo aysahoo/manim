@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/ayushranjansahoo/Desktop/manim/media/videos/gravitation/1080p60/partial_movie_files/GravitationExplanation/3977891868_564931759_223132457.mp4'
+file 'file:/Users/ayushranjansahoo/Desktop/manim/media/videos/gravitation/1080p60/partial_movie_files/GravitationExplanation/2852726489_2084140003_2539737572.mp4'
+file 'file:/Users/ayushranjansahoo/Desktop/manim/media/videos/gravitation/1080p60/partial_movie_files/GravitationExplanation/2852726489_3421439534_348050776.mp4'
+file 'file:/Users/ayushranjansahoo/Desktop/manim/media/videos/gravitation/1080p60/partial_movie_files/GravitationExplanation/2852726489_274586327_1101127183.mp4'
+file 'file:/Users/ayushranjansahoo/Desktop/manim/media/videos/gravitation/1080p60/partial_movie_files/GravitationExplanation/2852726489_2846602713_4024215135.mp4'
+file 'file:/Users/ayushranjansahoo/Desktop/manim/media/videos/gravitation/1080p60/partial_movie_files/GravitationExplanation/2852726489_1734327179_2825143703.mp4'
